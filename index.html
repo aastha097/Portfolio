@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aastha Mate | Deep learning and full-stack developer</title>
+<meta name="description" content="Aastha’s portfolio: deep learning, bioinformatics, AI agents and full-stack projects.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap">
+<style>
+:root{--ink:#1c1c1a;--dim:#55554f;--line:#d9d9d2;--green:#176b45}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:1.15rem/1.65 Newsreader,Georgia,serif}
+.wrap{max-width:820px;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-weight:600;line-height:1.15;margin:0 0 .7rem}
+h1{font-size:clamp(3rem,10vw,4.8rem)}h2{font-size:1.9rem}h3{font-size:1.35rem}
+a{color:var(--green);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+nav{display:flex;justify-content:flex-end;gap:1.5rem;padding:1.2rem 0}
+.hero{display:flex;flex-wrap:wrap-reverse;align-items:center;gap:2.5rem;padding:2rem 0 3rem}
+.hero>div{flex:1 1 320px}
+figure{margin:0;width:220px}
+figcaption{margin-top:.6rem;font-size:.95rem;font-style:italic;color:var(--dim)}
+.photo{width:220px;height:260px;border:1px solid var(--ink);display:grid;place-items:center;font-size:5rem;color:var(--green);overflow:hidden}
+.photo>*{grid-area:1/1}
+.photo img{position:relative;width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;margin-right:1.25rem}
+section{padding:2.5rem 0 .5rem;border-top:1px solid var(--ink)}
+article{display:grid;grid-template-columns:1fr 2fr;gap:1.5rem;padding:1.25rem 0;border-top:1px solid var(--line)}
+article p{margin:0 0 .5rem}
+article small{color:var(--dim)}
+footer{padding:3rem 0 2rem;color:var(--dim)}
+@media(max-width:640px){article{grid-template-columns:1fr;gap:.5rem}}
+:root{--ink:#3b241b;--dim:#6e4f41;--line:#c99f85;--green:#8a4630}
+body{background:#f6e6da}
+.wrap{max-width:940px}
+h1{font-size:clamp(4rem,15vw,8.5rem);font-style:italic}
+.hero{background:#e9c6ad;border-radius:12rem 12rem 1rem 1rem;padding:4rem 2rem 3rem;justify-content:center}
+.photo{width:240px;height:310px;border:6px solid #fbf1ea;border-radius:120px 120px 8px 8px;background:#d9a98c;color:#fbf1ea;box-shadow:0 24px 40px -20px #3b241b80}
+figure{width:240px}figcaption{text-align:center}
+.btn{margin:.5rem .6rem 0 0;padding:.5rem 1.3rem;border:1px solid var(--ink);border-radius:99px;color:var(--ink);text-decoration:none}
+.btn.main{background:var(--ink);color:#f6e6da}
+section{border-top:0}
+article{border-color:var(--line)}
+.lead{font-size:1.6rem;line-height:1.4;font-style:italic}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.about>div{background:#fbf1ea;border-radius:1rem;padding:1.4rem}
+#contact{background:var(--ink);color:#f6e6da;text-align:center;border-radius:1rem;padding:2.5rem 1rem;margin-top:2.5rem}
+#contact .btn{color:#f6e6da;border-color:#f6e6da}
+#contact .btn.main{background:#e9c6ad;color:var(--ink)}
+.hero{position:relative;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero>div,.hero figure{position:relative}
+.photo{transition:transform .15s}
+.filters button{font:inherit;color:var(--ink);background:none;border:1px solid var(--ink);border-radius:99px;padding:.3rem 1.1rem;margin:0 .5rem 1rem 0;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#f6e6da}
+article{transition:background .2s,padding .2s}
+article:hover{background:#fbf1ea;padding-inline:1rem}
+article[hidden]{display:none}
+.hero{background:none;border-radius:0;padding:3rem 0;overflow:visible}
+.hero canvas{-webkit-mask-image:radial-gradient(closest-side,#000 60%,transparent);mask-image:radial-gradient(closest-side,#000 60%,transparent)}
+.photo{border:0;border-radius:46% 54% 50% 50%/45% 45% 55% 55%}
+.btn,.btn.main,#contact .btn,#contact .btn.main{background:none;color:var(--green);border:0;border-radius:0;padding:0;margin:.5rem 1.5rem 0 0;text-decoration:underline;text-underline-offset:5px}
+section,article{border:0}
+article:hover{background:none;padding-inline:0;transform:translateX(10px)}
+article{transition:transform .2s}
+.about>div{background:none;border-radius:0;padding:0}
+.about{gap:2rem}
+#contact{background:none;color:var(--ink);border-radius:0;margin:0;padding:2.5rem 0;text-align:left}
+.filters button,.filters button[aria-pressed=true]{background:none;color:var(--ink);border:0;border-radius:0;padding:0;margin-right:1.5rem}
+.filters button[aria-pressed=true]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+:root{--ink:#d8ccc4;--dim:#a2948b;--green:#cfa58c}
+body{background:#000}
+.photo{background:#1c1512;color:#cfa58c;box-shadow:none}
+h1 svg{display:block;width:100%;max-width:240px}
+.hero>div{flex-basis:380px}
+article.show{grid-template-columns:1.1fr 1fr;gap:2.5rem;align-items:center;padding:2.5rem 0}
+article.show:hover{transform:none}
+.show h3{font-size:2.4rem;margin:.4rem 0 .8rem}
+.shot{display:grid;place-items:center;aspect-ratio:16/10;background:#100c0b;border-radius:10px;overflow:hidden;color:var(--dim)}
+.shot>*{grid-area:1/1}
+.shot img{position:relative;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .4s}
+.shot:hover img{transform:scale(1.04)}
+.show ul{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1rem 0}
+.show li{border:1px solid #cfa58c55;border-radius:99px;padding:.1rem .8rem;font-size:.95rem;color:var(--dim)}
+@media(max-width:640px){article.show{grid-template-columns:1fr;gap:1rem}}
+.cta{display:flex;flex-wrap:wrap;gap:1rem;margin:1.5rem 0 1rem}
+.hero .btn.pill{margin:0;padding:.75rem 1.5rem;border:1px solid #d8ccc440;border-radius:99px;text-decoration:none;text-transform:uppercase;font:600 .9rem/1.4 ui-monospace,Consolas,monospace;letter-spacing:.06em;color:var(--ink)}
+.hero .btn.pill:hover{border-color:var(--green)}
+.hero .btn.pill.fill{background:#b7a07e;border-color:#b7a07e;color:#14100c}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;-webkit-mask-image:none;mask-image:none}
+figure{width:300px;max-width:100%}
+.photo{width:100%;height:auto;aspect-ratio:4/5;border:1px solid #d8ccc440;border-radius:8px;rotate:-1.5deg;box-shadow:0 20px 60px -20px #cfa58c40}
+.photo img{position:absolute;inset:0;object-position:center 40%}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<main>
+<div class="hero">
+  <div>
+    <h1><svg viewBox="0 0 354 164" role="img" aria-label="Aastha Mate" shape-rendering="crispEdges"><path fill="#5c4438" d="M14 4h10v10h-10z"/><path fill="#cdbdb2" d="M10 0h10v10h-10z"/><path fill="#a98c7a" d="M10 8h10v2h-10z"/><path fill="#5c4438" d="M24 4h10v10h-10z"/><path fill="#e3d8d0" d="M20 0h10v10h-10z"/><path fill="#a98c7a" d="M20 8h10v2h-10z"/><path fill="#5c4438" d="M34 4h10v10h-10z"/><path fill="#d8ccc4" d="M30 0h10v10h-10z"/><path fill="#a98c7a" d="M30 8h10v2h-10z"/><path fill="#5c4438" d="M4 14h10v10h-10z"/><path fill="#cdbdb2" d="M0 10h10v10h-10z"/><path fill="#a98c7a" d="M0 18h10v2h-10z"/><path fill="#5c4438" d="M44 14h10v10h-10z"/><path fill="#e3d8d0" d="M40 10h10v10h-10z"/><path fill="#a98c7a" d="M40 18h10v2h-10z"/><path fill="#5c4438" d="M4 24h10v10h-10z"/><path fill="#e3d8d0" d="M0 20h10v10h-10z"/><path fill="#a98c7a" d="M0 28h10v2h-10z"/><path fill="#5c4438" d="M44 24h10v10h-10z"/><path fill="#d8ccc4" d="M40 20h10v10h-10z"/><path fill="#a98c7a" d="M40 28h10v2h-10z"/><path fill="#5c4438" d="M4 34h10v10h-10z"/><path fill="#d8ccc4" d="M0 30h10v10h-10z"/><path fill="#a98c7a" d="M0 38h10v2h-10z"/><path fill="#5c4438" d="M14 34h10v10h-10z"/><path fill="#cdbdb2" d="M10 30h10v10h-10z"/><path fill="#a98c7a" d="M10 38h10v2h-10z"/><path fill="#5c4438" d="M24 34h10v10h-10z"/><path fill="#e3d8d0" d="M20 30h10v10h-10z"/><path fill="#a98c7a" d="M20 38h10v2h-10z"/><path fill="#5c4438" d="M34 34h10v10h-10z"/><path fill="#d8ccc4" d="M30 30h10v10h-10z"/><path fill="#a98c7a" d="M30 38h10v2h-10z"/><path fill="#5c4438" d="M44 34h10v10h-10z"/><path fill="#cdbdb2" d="M40 30h10v10h-10z"/><path fill="#a98c7a" d="M40 38h10v2h-10z"/><path fill="#5c4438" d="M4 44h10v10h-10z"/><path fill="#cdbdb2" d="M0 40h10v10h-10z"/><path fill="#a98c7a" d="M0 48h10v2h-10z"/><path fill="#5c4438" d="M44 44h10v10h-10z"/><path fill="#e3d8d0" d="M40 40h10v10h-10z"/><path fill="#a98c7a" d="M40 48h10v2h-10z"/><path fill="#5c4438" d="M4 54h10v10h-10z"/><path fill="#e3d8d0" d="M0 50h10v10h-10z"/><path fill="#a98c7a" d="M0 58h10v2h-10z"/><path fill="#5c4438" d="M44 54h10v10h-10z"/><path fill="#d8ccc4" d="M40 50h10v10h-10z"/><path fill="#a98c7a" d="M40 58h10v2h-10z"/><path fill="#5c4438" d="M4 64h10v10h-10z"/><path fill="#d8ccc4" d="M0 60h10v10h-10z"/><path fill="#a98c7a" d="M0 68h10v2h-10z"/><path fill="#5c4438" d="M44 64h10v10h-10z"/><path fill="#cdbdb2" d="M40 60h10v10h-10z"/><path fill="#a98c7a" d="M40 68h10v2h-10z"/><path fill="#5c4438" d="M74 4h10v10h-10z"/><path fill="#e3d8d0" d="M70 0h10v10h-10z"/><path fill="#a98c7a" d="M70 8h10v2h-10z"/><path fill="#5c4438" d="M84 4h10v10h-10z"/><path fill="#d8ccc4" d="M80 0h10v10h-10z"/><path fill="#a98c7a" d="M80 8h10v2h-10z"/><path fill="#5c4438" d="M94 4h10v10h-10z"/><path fill="#cdbdb2" d="M90 0h10v10h-10z"/><path fill="#a98c7a" d="M90 8h10v2h-10z"/><path fill="#5c4438" d="M64 14h10v10h-10z"/><path fill="#e3d8d0" d="M60 10h10v10h-10z"/><path fill="#a98c7a" d="M60 18h10v2h-10z"/><path fill="#5c4438" d="M104 14h10v10h-10z"/><path fill="#d8ccc4" d="M100 10h10v10h-10z"/><path fill="#a98c7a" d="M100 18h10v2h-10z"/><path fill="#5c4438" d="M64 24h10v10h-10z"/><path fill="#d8ccc4" d="M60 20h10v10h-10z"/><path fill="#a98c7a" d="M60 28h10v2h-10z"/><path fill="#5c4438" d="M104 24h10v10h-10z"/><path fill="#cdbdb2" d="M100 20h10v10h-10z"/><path fill="#a98c7a" d="M100 28h10v2h-10z"/><path fill="#5c4438" d="M64 34h10v10h-10z"/><path fill="#cdbdb2" d="M60 30h10v10h-10z"/><path fill="#a98c7a" d="M60 38h10v2h-10z"/><path fill="#5c4438" d="M74 34h10v10h-10z"/><path fill="#e3d8d0" d="M70 30h10v10h-10z"/><path fill="#a98c7a" d="M70 38h10v2h-10z"/><path fill="#5c4438" d="M84 34h10v10h-10z"/><path fill="#d8ccc4" d="M80 30h10v10h-10z"/><path fill="#a98c7a" d="M80 38h10v2h-10z"/><path fill="#5c4438" d="M94 34h10v10h-10z"/><path fill="#cdbdb2" d="M90 30h10v10h-10z"/><path fill="#a98c7a" d="M90 38h10v2h-10z"/><path fill="#5c4438" d="M104 34h10v10h-10z"/><path fill="#e3d8d0" d="M100 30h10v10h-10z"/><path fill="#a98c7a" d="M100 38h10v2h-10z"/><path fill="#5c4438" d="M64 44h10v10h-10z"/><path fill="#e3d8d0" d="M60 40h10v10h-10z"/><path fill="#a98c7a" d="M60 48h10v2h-10z"/><path fill="#5c4438" d="M104 44h10v10h-10z"/><path fill="#d8ccc4" d="M100 40h10v10h-10z"/><path fill="#a98c7a" d="M100 48h10v2h-10z"/><path fill="#5c4438" d="M64 54h10v10h-10z"/><path fill="#d8ccc4" d="M60 50h10v10h-10z"/><path fill="#a98c7a" d="M60 58h10v2h-10z"/><path fill="#5c4438" d="M104 54h10v10h-10z"/><path fill="#cdbdb2" d="M100 50h10v10h-10z"/><path fill="#a98c7a" d="M100 58h10v2h-10z"/><path fill="#5c4438" d="M64 64h10v10h-10z"/><path fill="#cdbdb2" d="M60 60h10v10h-10z"/><path fill="#a98c7a" d="M60 68h10v2h-10z"/><path fill="#5c4438" d="M104 64h10v10h-10z"/><path fill="#e3d8d0" d="M100 60h10v10h-10z"/><path fill="#a98c7a" d="M100 68h10v2h-10z"/><path fill="#5c4438" d="M134 4h10v10h-10z"/><path fill="#d8ccc4" d="M130 0h10v10h-10z"/><path fill="#a98c7a" d="M130 8h10v2h-10z"/><path fill="#5c4438" d="M144 4h10v10h-10z"/><path fill="#cdbdb2" d="M140 0h10v10h-10z"/><path fill="#a98c7a" d="M140 8h10v2h-10z"/><path fill="#5c4438" d="M154 4h10v10h-10z"/><path fill="#e3d8d0" d="M150 0h10v10h-10z"/><path fill="#a98c7a" d="M150 8h10v2h-10z"/><path fill="#5c4438" d="M164 4h10v10h-10z"/><path fill="#d8ccc4" d="M160 0h10v10h-10z"/><path fill="#a98c7a" d="M160 8h10v2h-10z"/><path fill="#5c4438" d="M124 14h10v10h-10z"/><path fill="#d8ccc4" d="M120 10h10v10h-10z"/><path fill="#a98c7a" d="M120 18h10v2h-10z"/><path fill="#5c4438" d="M124 24h10v10h-10z"/><path fill="#cdbdb2" d="M120 20h10v10h-10z"/><path fill="#a98c7a" d="M120 28h10v2h-10z"/><path fill="#5c4438" d="M134 34h10v10h-10z"/><path fill="#d8ccc4" d="M130 30h10v10h-10z"/><path fill="#a98c7a" d="M130 38h10v2h-10z"/><path fill="#5c4438" d="M144 34h10v10h-10z"/><path fill="#cdbdb2" d="M140 30h10v10h-10z"/><path fill="#a98c7a" d="M140 38h10v2h-10z"/><path fill="#5c4438" d="M154 34h10v10h-10z"/><path fill="#e3d8d0" d="M150 30h10v10h-10z"/><path fill="#a98c7a" d="M150 38h10v2h-10z"/><path fill="#5c4438" d="M164 44h10v10h-10z"/><path fill="#cdbdb2" d="M160 40h10v10h-10z"/><path fill="#a98c7a" d="M160 48h10v2h-10z"/><path fill="#5c4438" d="M164 54h10v10h-10z"/><path fill="#e3d8d0" d="M160 50h10v10h-10z"/><path fill="#a98c7a" d="M160 58h10v2h-10z"/><path fill="#5c4438" d="M124 64h10v10h-10z"/><path fill="#e3d8d0" d="M120 60h10v10h-10z"/><path fill="#a98c7a" d="M120 68h10v2h-10z"/><path fill="#5c4438" d="M134 64h10v10h-10z"/><path fill="#d8ccc4" d="M130 60h10v10h-10z"/><path fill="#a98c7a" d="M130 68h10v2h-10z"/><path fill="#5c4438" d="M144 64h10v10h-10z"/><path fill="#cdbdb2" d="M140 60h10v10h-10z"/><path fill="#a98c7a" d="M140 68h10v2h-10z"/><path fill="#5c4438" d="M154 64h10v10h-10z"/><path fill="#e3d8d0" d="M150 60h10v10h-10z"/><path fill="#a98c7a" d="M150 68h10v2h-10z"/><path fill="#5c4438" d="M184 4h10v10h-10z"/><path fill="#d8ccc4" d="M180 0h10v10h-10z"/><path fill="#a98c7a" d="M180 8h10v2h-10z"/><path fill="#5c4438" d="M194 4h10v10h-10z"/><path fill="#cdbdb2" d="M190 0h10v10h-10z"/><path fill="#a98c7a" d="M190 8h10v2h-10z"/><path fill="#5c4438" d="M204 4h10v10h-10z"/><path fill="#e3d8d0" d="M200 0h10v10h-10z"/><path fill="#a98c7a" d="M200 8h10v2h-10z"/><path fill="#5c4438" d="M214 4h10v10h-10z"/><path fill="#d8ccc4" d="M210 0h10v10h-10z"/><path fill="#a98c7a" d="M210 8h10v2h-10z"/><path fill="#5c4438" d="M224 4h10v10h-10z"/><path fill="#cdbdb2" d="M220 0h10v10h-10z"/><path fill="#a98c7a" d="M220 8h10v2h-10z"/><path fill="#5c4438" d="M204 14h10v10h-10z"/><path fill="#d8ccc4" d="M200 10h10v10h-10z"/><path fill="#a98c7a" d="M200 18h10v2h-10z"/><path fill="#5c4438" d="M204 24h10v10h-10z"/><path fill="#cdbdb2" d="M200 20h10v10h-10z"/><path fill="#a98c7a" d="M200 28h10v2h-10z"/><path fill="#5c4438" d="M204 34h10v10h-10z"/><path fill="#e3d8d0" d="M200 30h10v10h-10z"/><path fill="#a98c7a" d="M200 38h10v2h-10z"/><path fill="#5c4438" d="M204 44h10v10h-10z"/><path fill="#d8ccc4" d="M200 40h10v10h-10z"/><path fill="#a98c7a" d="M200 48h10v2h-10z"/><path fill="#5c4438" d="M204 54h10v10h-10z"/><path fill="#cdbdb2" d="M200 50h10v10h-10z"/><path fill="#a98c7a" d="M200 58h10v2h-10z"/><path fill="#5c4438" d="M204 64h10v10h-10z"/><path fill="#e3d8d0" d="M200 60h10v10h-10z"/><path fill="#a98c7a" d="M200 68h10v2h-10z"/><path fill="#5c4438" d="M244 4h10v10h-10z"/><path fill="#cdbdb2" d="M240 0h10v10h-10z"/><path fill="#a98c7a" d="M240 8h10v2h-10z"/><path fill="#5c4438" d="M284 4h10v10h-10z"/><path fill="#e3d8d0" d="M280 0h10v10h-10z"/><path fill="#a98c7a" d="M280 8h10v2h-10z"/><path fill="#5c4438" d="M244 14h10v10h-10z"/><path fill="#e3d8d0" d="M240 10h10v10h-10z"/><path fill="#a98c7a" d="M240 18h10v2h-10z"/><path fill="#5c4438" d="M284 14h10v10h-10z"/><path fill="#d8ccc4" d="M280 10h10v10h-10z"/><path fill="#a98c7a" d="M280 18h10v2h-10z"/><path fill="#5c4438" d="M244 24h10v10h-10z"/><path fill="#d8ccc4" d="M240 20h10v10h-10z"/><path fill="#a98c7a" d="M240 28h10v2h-10z"/><path fill="#5c4438" d="M284 24h10v10h-10z"/><path fill="#cdbdb2" d="M280 20h10v10h-10z"/><path fill="#a98c7a" d="M280 28h10v2h-10z"/><path fill="#5c4438" d="M244 34h10v10h-10z"/><path fill="#cdbdb2" d="M240 30h10v10h-10z"/><path fill="#a98c7a" d="M240 38h10v2h-10z"/><path fill="#5c4438" d="M254 34h10v10h-10z"/><path fill="#e3d8d0" d="M250 30h10v10h-10z"/><path fill="#a98c7a" d="M250 38h10v2h-10z"/><path fill="#5c4438" d="M264 34h10v10h-10z"/><path fill="#d8ccc4" d="M260 30h10v10h-10z"/><path fill="#a98c7a" d="M260 38h10v2h-10z"/><path fill="#5c4438" d="M274 34h10v10h-10z"/><path fill="#cdbdb2" d="M270 30h10v10h-10z"/><path fill="#a98c7a" d="M270 38h10v2h-10z"/><path fill="#5c4438" d="M284 34h10v10h-10z"/><path fill="#e3d8d0" d="M280 30h10v10h-10z"/><path fill="#a98c7a" d="M280 38h10v2h-10z"/><path fill="#5c4438" d="M244 44h10v10h-10z"/><path fill="#e3d8d0" d="M240 40h10v10h-10z"/><path fill="#a98c7a" d="M240 48h10v2h-10z"/><path fill="#5c4438" d="M284 44h10v10h-10z"/><path fill="#d8ccc4" d="M280 40h10v10h-10z"/><path fill="#a98c7a" d="M280 48h10v2h-10z"/><path fill="#5c4438" d="M244 54h10v10h-10z"/><path fill="#d8ccc4" d="M240 50h10v10h-10z"/><path fill="#a98c7a" d="M240 58h10v2h-10z"/><path fill="#5c4438" d="M284 54h10v10h-10z"/><path fill="#cdbdb2" d="M280 50h10v10h-10z"/><path fill="#a98c7a" d="M280 58h10v2h-10z"/><path fill="#5c4438" d="M244 64h10v10h-10z"/><path fill="#cdbdb2" d="M240 60h10v10h-10z"/><path fill="#a98c7a" d="M240 68h10v2h-10z"/><path fill="#5c4438" d="M284 64h10v10h-10z"/><path fill="#e3d8d0" d="M280 60h10v10h-10z"/><path fill="#a98c7a" d="M280 68h10v2h-10z"/><path fill="#5c4438" d="M314 4h10v10h-10z"/><path fill="#d8ccc4" d="M310 0h10v10h-10z"/><path fill="#a98c7a" d="M310 8h10v2h-10z"/><path fill="#5c4438" d="M324 4h10v10h-10z"/><path fill="#cdbdb2" d="M320 0h10v10h-10z"/><path fill="#a98c7a" d="M320 8h10v2h-10z"/><path fill="#5c4438" d="M334 4h10v10h-10z"/><path fill="#e3d8d0" d="M330 0h10v10h-10z"/><path fill="#a98c7a" d="M330 8h10v2h-10z"/><path fill="#5c4438" d="M304 14h10v10h-10z"/><path fill="#d8ccc4" d="M300 10h10v10h-10z"/><path fill="#a98c7a" d="M300 18h10v2h-10z"/><path fill="#5c4438" d="M344 14h10v10h-10z"/><path fill="#cdbdb2" d="M340 10h10v10h-10z"/><path fill="#a98c7a" d="M340 18h10v2h-10z"/><path fill="#5c4438" d="M304 24h10v10h-10z"/><path fill="#cdbdb2" d="M300 20h10v10h-10z"/><path fill="#a98c7a" d="M300 28h10v2h-10z"/><path fill="#5c4438" d="M344 24h10v10h-10z"/><path fill="#e3d8d0" d="M340 20h10v10h-10z"/><path fill="#a98c7a" d="M340 28h10v2h-10z"/><path fill="#5c4438" d="M304 34h10v10h-10z"/><path fill="#e3d8d0" d="M300 30h10v10h-10z"/><path fill="#a98c7a" d="M300 38h10v2h-10z"/><path fill="#5c4438" d="M314 34h10v10h-10z"/><path fill="#d8ccc4" d="M310 30h10v10h-10z"/><path fill="#a98c7a" d="M310 38h10v2h-10z"/><path fill="#5c4438" d="M324 34h10v10h-10z"/><path fill="#cdbdb2" d="M320 30h10v10h-10z"/><path fill="#a98c7a" d="M320 38h10v2h-10z"/><path fill="#5c4438" d="M334 34h10v10h-10z"/><path fill="#e3d8d0" d="M330 30h10v10h-10z"/><path fill="#a98c7a" d="M330 38h10v2h-10z"/><path fill="#5c4438" d="M344 34h10v10h-10z"/><path fill="#d8ccc4" d="M340 30h10v10h-10z"/><path fill="#a98c7a" d="M340 38h10v2h-10z"/><path fill="#5c4438" d="M304 44h10v10h-10z"/><path fill="#d8ccc4" d="M300 40h10v10h-10z"/><path fill="#a98c7a" d="M300 48h10v2h-10z"/><path fill="#5c4438" d="M344 44h10v10h-10z"/><path fill="#cdbdb2" d="M340 40h10v10h-10z"/><path fill="#a98c7a" d="M340 48h10v2h-10z"/><path fill="#5c4438" d="M304 54h10v10h-10z"/><path fill="#cdbdb2" d="M300 50h10v10h-10z"/><path fill="#a98c7a" d="M300 58h10v2h-10z"/><path fill="#5c4438" d="M344 54h10v10h-10z"/><path fill="#e3d8d0" d="M340 50h10v10h-10z"/><path fill="#a98c7a" d="M340 58h10v2h-10z"/><path fill="#5c4438" d="M304 64h10v10h-10z"/><path fill="#e3d8d0" d="M300 60h10v10h-10z"/><path fill="#a98c7a" d="M300 68h10v2h-10z"/><path fill="#5c4438" d="M344 64h10v10h-10z"/><path fill="#d8ccc4" d="M340 60h10v10h-10z"/><path fill="#a98c7a" d="M340 68h10v2h-10z"/><path fill="#5c4438" d="M4 94h10v10h-10z"/><path fill="#d8ccc4" d="M0 90h10v10h-10z"/><path fill="#a98c7a" d="M0 98h10v2h-10z"/><path fill="#5c4438" d="M44 94h10v10h-10z"/><path fill="#cdbdb2" d="M40 90h10v10h-10z"/><path fill="#a98c7a" d="M40 98h10v2h-10z"/><path fill="#5c4438" d="M4 104h10v10h-10z"/><path fill="#cdbdb2" d="M0 100h10v10h-10z"/><path fill="#a98c7a" d="M0 108h10v2h-10z"/><path fill="#5c4438" d="M14 104h10v10h-10z"/><path fill="#e3d8d0" d="M10 100h10v10h-10z"/><path fill="#a98c7a" d="M10 108h10v2h-10z"/><path fill="#5c4438" d="M34 104h10v10h-10z"/><path fill="#cdbdb2" d="M30 100h10v10h-10z"/><path fill="#a98c7a" d="M30 108h10v2h-10z"/><path fill="#5c4438" d="M44 104h10v10h-10z"/><path fill="#e3d8d0" d="M40 100h10v10h-10z"/><path fill="#a98c7a" d="M40 108h10v2h-10z"/><path fill="#5c4438" d="M4 114h10v10h-10z"/><path fill="#e3d8d0" d="M0 110h10v10h-10z"/><path fill="#a98c7a" d="M0 118h10v2h-10z"/><path fill="#5c4438" d="M24 114h10v10h-10z"/><path fill="#cdbdb2" d="M20 110h10v10h-10z"/><path fill="#a98c7a" d="M20 118h10v2h-10z"/><path fill="#5c4438" d="M44 114h10v10h-10z"/><path fill="#d8ccc4" d="M40 110h10v10h-10z"/><path fill="#a98c7a" d="M40 118h10v2h-10z"/><path fill="#5c4438" d="M4 124h10v10h-10z"/><path fill="#d8ccc4" d="M0 120h10v10h-10z"/><path fill="#a98c7a" d="M0 128h10v2h-10z"/><path fill="#5c4438" d="M24 124h10v10h-10z"/><path fill="#e3d8d0" d="M20 120h10v10h-10z"/><path fill="#a98c7a" d="M20 128h10v2h-10z"/><path fill="#5c4438" d="M44 124h10v10h-10z"/><path fill="#cdbdb2" d="M40 120h10v10h-10z"/><path fill="#a98c7a" d="M40 128h10v2h-10z"/><path fill="#5c4438" d="M4 134h10v10h-10z"/><path fill="#cdbdb2" d="M0 130h10v10h-10z"/><path fill="#a98c7a" d="M0 138h10v2h-10z"/><path fill="#5c4438" d="M44 134h10v10h-10z"/><path fill="#e3d8d0" d="M40 130h10v10h-10z"/><path fill="#a98c7a" d="M40 138h10v2h-10z"/><path fill="#5c4438" d="M4 144h10v10h-10z"/><path fill="#e3d8d0" d="M0 140h10v10h-10z"/><path fill="#a98c7a" d="M0 148h10v2h-10z"/><path fill="#5c4438" d="M44 144h10v10h-10z"/><path fill="#d8ccc4" d="M40 140h10v10h-10z"/><path fill="#a98c7a" d="M40 148h10v2h-10z"/><path fill="#5c4438" d="M4 154h10v10h-10z"/><path fill="#d8ccc4" d="M0 150h10v10h-10z"/><path fill="#a98c7a" d="M0 158h10v2h-10z"/><path fill="#5c4438" d="M44 154h10v10h-10z"/><path fill="#cdbdb2" d="M40 150h10v10h-10z"/><path fill="#a98c7a" d="M40 158h10v2h-10z"/><path fill="#5c4438" d="M74 94h10v10h-10z"/><path fill="#e3d8d0" d="M70 90h10v10h-10z"/><path fill="#a98c7a" d="M70 98h10v2h-10z"/><path fill="#5c4438" d="M84 94h10v10h-10z"/><path fill="#d8ccc4" d="M80 90h10v10h-10z"/><path fill="#a98c7a" d="M80 98h10v2h-10z"/><path fill="#5c4438" d="M94 94h10v10h-10z"/><path fill="#cdbdb2" d="M90 90h10v10h-10z"/><path fill="#a98c7a" d="M90 98h10v2h-10z"/><path fill="#5c4438" d="M64 104h10v10h-10z"/><path fill="#e3d8d0" d="M60 100h10v10h-10z"/><path fill="#a98c7a" d="M60 108h10v2h-10z"/><path fill="#5c4438" d="M104 104h10v10h-10z"/><path fill="#d8ccc4" d="M100 100h10v10h-10z"/><path fill="#a98c7a" d="M100 108h10v2h-10z"/><path fill="#5c4438" d="M64 114h10v10h-10z"/><path fill="#d8ccc4" d="M60 110h10v10h-10z"/><path fill="#a98c7a" d="M60 118h10v2h-10z"/><path fill="#5c4438" d="M104 114h10v10h-10z"/><path fill="#cdbdb2" d="M100 110h10v10h-10z"/><path fill="#a98c7a" d="M100 118h10v2h-10z"/><path fill="#5c4438" d="M64 124h10v10h-10z"/><path fill="#cdbdb2" d="M60 120h10v10h-10z"/><path fill="#a98c7a" d="M60 128h10v2h-10z"/><path fill="#5c4438" d="M74 124h10v10h-10z"/><path fill="#e3d8d0" d="M70 120h10v10h-10z"/><path fill="#a98c7a" d="M70 128h10v2h-10z"/><path fill="#5c4438" d="M84 124h10v10h-10z"/><path fill="#d8ccc4" d="M80 120h10v10h-10z"/><path fill="#a98c7a" d="M80 128h10v2h-10z"/><path fill="#5c4438" d="M94 124h10v10h-10z"/><path fill="#cdbdb2" d="M90 120h10v10h-10z"/><path fill="#a98c7a" d="M90 128h10v2h-10z"/><path fill="#5c4438" d="M104 124h10v10h-10z"/><path fill="#e3d8d0" d="M100 120h10v10h-10z"/><path fill="#a98c7a" d="M100 128h10v2h-10z"/><path fill="#5c4438" d="M64 134h10v10h-10z"/><path fill="#e3d8d0" d="M60 130h10v10h-10z"/><path fill="#a98c7a" d="M60 138h10v2h-10z"/><path fill="#5c4438" d="M104 134h10v10h-10z"/><path fill="#d8ccc4" d="M100 130h10v10h-10z"/><path fill="#a98c7a" d="M100 138h10v2h-10z"/><path fill="#5c4438" d="M64 144h10v10h-10z"/><path fill="#d8ccc4" d="M60 140h10v10h-10z"/><path fill="#a98c7a" d="M60 148h10v2h-10z"/><path fill="#5c4438" d="M104 144h10v10h-10z"/><path fill="#cdbdb2" d="M100 140h10v10h-10z"/><path fill="#a98c7a" d="M100 148h10v2h-10z"/><path fill="#5c4438" d="M64 154h10v10h-10z"/><path fill="#cdbdb2" d="M60 150h10v10h-10z"/><path fill="#a98c7a" d="M60 158h10v2h-10z"/><path fill="#5c4438" d="M104 154h10v10h-10z"/><path fill="#e3d8d0" d="M100 150h10v10h-10z"/><path fill="#a98c7a" d="M100 158h10v2h-10z"/><path fill="#5c4438" d="M124 94h10v10h-10z"/><path fill="#e3d8d0" d="M120 90h10v10h-10z"/><path fill="#a98c7a" d="M120 98h10v2h-10z"/><path fill="#5c4438" d="M134 94h10v10h-10z"/><path fill="#d8ccc4" d="M130 90h10v10h-10z"/><path fill="#a98c7a" d="M130 98h10v2h-10z"/><path fill="#5c4438" d="M144 94h10v10h-10z"/><path fill="#cdbdb2" d="M140 90h10v10h-10z"/><path fill="#a98c7a" d="M140 98h10v2h-10z"/><path fill="#5c4438" d="M154 94h10v10h-10z"/><path fill="#e3d8d0" d="M150 90h10v10h-10z"/><path fill="#a98c7a" d="M150 98h10v2h-10z"/><path fill="#5c4438" d="M164 94h10v10h-10z"/><path fill="#d8ccc4" d="M160 90h10v10h-10z"/><path fill="#a98c7a" d="M160 98h10v2h-10z"/><path fill="#5c4438" d="M144 104h10v10h-10z"/><path fill="#e3d8d0" d="M140 100h10v10h-10z"/><path fill="#a98c7a" d="M140 108h10v2h-10z"/><path fill="#5c4438" d="M144 114h10v10h-10z"/><path fill="#d8ccc4" d="M140 110h10v10h-10z"/><path fill="#a98c7a" d="M140 118h10v2h-10z"/><path fill="#5c4438" d="M144 124h10v10h-10z"/><path fill="#cdbdb2" d="M140 120h10v10h-10z"/><path fill="#a98c7a" d="M140 128h10v2h-10z"/><path fill="#5c4438" d="M144 134h10v10h-10z"/><path fill="#e3d8d0" d="M140 130h10v10h-10z"/><path fill="#a98c7a" d="M140 138h10v2h-10z"/><path fill="#5c4438" d="M144 144h10v10h-10z"/><path fill="#d8ccc4" d="M140 140h10v10h-10z"/><path fill="#a98c7a" d="M140 148h10v2h-10z"/><path fill="#5c4438" d="M144 154h10v10h-10z"/><path fill="#cdbdb2" d="M140 150h10v10h-10z"/><path fill="#a98c7a" d="M140 158h10v2h-10z"/><path fill="#5c4438" d="M184 94h10v10h-10z"/><path fill="#d8ccc4" d="M180 90h10v10h-10z"/><path fill="#a98c7a" d="M180 98h10v2h-10z"/><path fill="#5c4438" d="M194 94h10v10h-10z"/><path fill="#cdbdb2" d="M190 90h10v10h-10z"/><path fill="#a98c7a" d="M190 98h10v2h-10z"/><path fill="#5c4438" d="M204 94h10v10h-10z"/><path fill="#e3d8d0" d="M200 90h10v10h-10z"/><path fill="#a98c7a" d="M200 98h10v2h-10z"/><path fill="#5c4438" d="M214 94h10v10h-10z"/><path fill="#d8ccc4" d="M210 90h10v10h-10z"/><path fill="#a98c7a" d="M210 98h10v2h-10z"/><path fill="#5c4438" d="M224 94h10v10h-10z"/><path fill="#cdbdb2" d="M220 90h10v10h-10z"/><path fill="#a98c7a" d="M220 98h10v2h-10z"/><path fill="#5c4438" d="M184 104h10v10h-10z"/><path fill="#cdbdb2" d="M180 100h10v10h-10z"/><path fill="#a98c7a" d="M180 108h10v2h-10z"/><path fill="#5c4438" d="M184 114h10v10h-10z"/><path fill="#e3d8d0" d="M180 110h10v10h-10z"/><path fill="#a98c7a" d="M180 118h10v2h-10z"/><path fill="#5c4438" d="M184 124h10v10h-10z"/><path fill="#d8ccc4" d="M180 120h10v10h-10z"/><path fill="#a98c7a" d="M180 128h10v2h-10z"/><path fill="#5c4438" d="M194 124h10v10h-10z"/><path fill="#cdbdb2" d="M190 120h10v10h-10z"/><path fill="#a98c7a" d="M190 128h10v2h-10z"/><path fill="#5c4438" d="M204 124h10v10h-10z"/><path fill="#e3d8d0" d="M200 120h10v10h-10z"/><path fill="#a98c7a" d="M200 128h10v2h-10z"/><path fill="#5c4438" d="M214 124h10v10h-10z"/><path fill="#d8ccc4" d="M210 120h10v10h-10z"/><path fill="#a98c7a" d="M210 128h10v2h-10z"/><path fill="#5c4438" d="M184 134h10v10h-10z"/><path fill="#cdbdb2" d="M180 130h10v10h-10z"/><path fill="#a98c7a" d="M180 138h10v2h-10z"/><path fill="#5c4438" d="M184 144h10v10h-10z"/><path fill="#e3d8d0" d="M180 140h10v10h-10z"/><path fill="#a98c7a" d="M180 148h10v2h-10z"/><path fill="#5c4438" d="M184 154h10v10h-10z"/><path fill="#d8ccc4" d="M180 150h10v10h-10z"/><path fill="#a98c7a" d="M180 158h10v2h-10z"/><path fill="#5c4438" d="M194 154h10v10h-10z"/><path fill="#cdbdb2" d="M190 150h10v10h-10z"/><path fill="#a98c7a" d="M190 158h10v2h-10z"/><path fill="#5c4438" d="M204 154h10v10h-10z"/><path fill="#e3d8d0" d="M200 150h10v10h-10z"/><path fill="#a98c7a" d="M200 158h10v2h-10z"/><path fill="#5c4438" d="M214 154h10v10h-10z"/><path fill="#d8ccc4" d="M210 150h10v10h-10z"/><path fill="#a98c7a" d="M210 158h10v2h-10z"/><path fill="#5c4438" d="M224 154h10v10h-10z"/><path fill="#cdbdb2" d="M220 150h10v10h-10z"/><path fill="#a98c7a" d="M220 158h10v2h-10z"/></svg></h1>
+    <p>I’m a developer at IIIT Nagpur working on deep learning, bioinformatics, AI agents and full-stack apps. I like turning research ideas into working code, and I practise DSA on NeetCode.</p>
+    <div class="cta"><a class="btn pill fill" href="resume.pdf" target="_blank" rel="noopener">View résumé</a><a class="btn pill" href="#work">See the work ↓</a></div>
+    <a class="btn" href="https://github.com/aastha097">GitHub</a>
+    <a class="btn" href="https://leetcode.com/u/aastha902/">LeetCode</a>
+  </div>
+  <figure><div class="photo"><span aria-hidden="true">A</span><img src="profile.jpg" alt="Aastha Mate" onerror="this.remove()"></div><figcaption>Deep learning × full-stack</figcaption></figure>
+</div>
+<section id="work">
+  <h2>Work</h2>
+  <div class="filters"><button data-f="all" aria-pressed="true">All</button><button data-f="web" aria-pressed="false">Full-stack</button><button data-f="ml" aria-pressed="false">Research</button></div>
+  <article data-k="web" class="show">
+    <div class="shot"><span>CoinDash</span><img src="coindash.png" alt="Screenshot of CoinDash" onerror="this.remove()"></div>
+    <div><small>01 · Payments / Full-stack</small><h3>CoinDash</h3><p>A digital wallet app: add money, send it to other users by phone number, and view your balance and transfers.</p><ul><li>Next.js</li><li>Prisma</li><li>PostgreSQL</li><li>Turborepo</li></ul>
+    <a href="https://coin-dash-iota.vercel.app">Live ↗</a> &nbsp; <a href="https://github.com/aastha097/CoinDash">GitHub ↗</a></div>
+  </article>
+  <article data-k="web" class="show">
+    <div class="shot"><span>Dispatch</span><img src="dispatch.png" alt="Screenshot of Dispatch" onerror="this.remove()"></div>
+    <div><small>02 · Productivity / Full-stack</small><h3>Dispatch</h3><p>A Kanban work order tracker: organizations hold boards, and work orders move from to do to done. It has JWT login and admin and member permissions enforced on the server.</p><ul><li>React</li><li>Vite</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
+    <a href="https://trello-57ps4c9ff-aasthamate181-9846s-projects.vercel.app/">Live ↗</a> &nbsp; <a href="https://github.com/aastha097/Dispatch-Kanban-workorder-tracker">GitHub ↗</a></div>
+  </article>
+  <article data-k="ml">
+    <div><h3>DeepCDR-Hybrid</h3><small>Python, PyTorch, transformers</small></div>
+    <div><p>Predicts how cancer cells respond to drugs. Cross-attention fuses drug representations with the cell line’s molecular profile, then a transformer encoder predicts the response. In progress.</p></div>
+  </article>
+</section>
+<section id="about">
+  <h2>About me</h2>
+  <p class="lead">I enjoy the space where research meets building: reading about a problem, modelling it, then shipping something people can click.</p>
+  <div class="about">
+    <div><h3>Research</h3><p>Deep learning and bioinformatics. I’m building DeepCDR-Hybrid to predict cancer drug response.</p><p>PyTorch, NumPy, pandas, scikit-learn</p></div>
+    <div><h3>Full-stack</h3><p>Apps with real accounts, permissions and data, such as CoinDash and Dispatch.</p><p>Next.js, React, Node.js, Express, Prisma, PostgreSQL, MongoDB</p></div>
+    <div><h3>Practice</h3><p>I’m exploring AI agents that fix production issues, and working through DSA on NeetCode.</p><p><a href="https://leetcode.com/u/aastha902/">My LeetCode profile</a></p></div>
+  </div>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <a class="btn main" href="mailto:bt23csa012@iiitn.ac.in">Email me</a>
+  <a class="btn" href="https://github.com/aastha097">GitHub</a>
+</section>
+</main>
+<footer>Aastha Mate, Nagpur</footer>
+</div>
+<script>
+const bs=document.querySelectorAll('.filters button');
+bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));
+document.querySelectorAll('article').forEach(a=>a.hidden=b.dataset.f!=='all'&&a.dataset.k!==b.dataset.f)});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+const h=document.querySelector('.hero'),ph=h.querySelector('.photo'),c=document.createElement('canvas');
+c.id='net';c.setAttribute('aria-hidden','true');document.body.prepend(c);
+const x=c.getContext('2d'),G=110;let W,H,d,m=null;
+const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight;d=[];
+for(let i=0;i*G<=W+G;i++)for(let j=0;j*G<=H+G;j++)d.push({bx:i*G+(j%2)*G/2-G/4,by:j*G,t:(i+j)*.7,ox:0,oy:0})};
+size();addEventListener('resize',size);
+addEventListener('pointermove',e=>m={x:e.clientX,y:e.clientY});
+addEventListener('pointerdown',e=>d.forEach(p=>{const a=p.x-e.clientX,b=p.y-e.clientY,l=Math.hypot(a,b)||1;if(l<200){p.ox+=a/l*30;p.oy+=b/l*30}}));
+document.documentElement.addEventListener('pointerleave',()=>m=null);
+h.onpointermove=e=>{const r=h.getBoundingClientRect();ph.style.transform=`perspective(600px) rotateY(${((e.clientX-r.left)/r.width-.5)*16}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*12}deg)`};
+h.onpointerleave=()=>ph.style.transform='';
+const line=(a,b,max,o)=>{const l=Math.hypot(a.x-b.x,a.y-b.y);if(l<max){x.globalAlpha=(1-l/max)*o;x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}};
+(function draw(t){x.clearRect(0,0,W,H);x.strokeStyle=x.fillStyle='#8d7364';
+d.forEach(p=>{p.ox*=.94;p.oy*=.94;p.x=p.bx+p.ox+Math.sin(t/2500+p.t)*14;p.y=p.by+p.oy+Math.cos(t/3000+p.t)*14});
+d.forEach((p,i)=>{x.globalAlpha=.3;x.beginPath();x.arc(p.x,p.y,1.6,0,7);x.fill();
+for(let j=i+1;j<d.length;j++)line(p,d[j],150,.3);if(m)line(p,m,180,.55)});
+requestAnimationFrame(draw)})(0);
+}
+</script>
+</body>
+</html>
