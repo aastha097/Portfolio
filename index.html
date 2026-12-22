@@ -92,11 +92,18 @@ article.show:hover{transform:none}
 figure{width:300px;max-width:100%}
 .photo{width:100%;height:auto;aspect-ratio:4/5;border:1px solid #d8ccc440;border-radius:8px;rotate:-1.5deg;box-shadow:0 20px 60px -20px #cfa58c40}
 .photo img{position:absolute;inset:0;object-position:center 40%}
+.exp{list-style:none;margin:0;padding:0}
+.exp li{display:grid;grid-template-columns:5rem 1fr;gap:1rem;padding:1.2rem 0}
+.exp .n{font:1.4rem ui-monospace,Consolas,monospace;color:var(--green)}
+.exp h3{font-size:1.6rem;margin:0 0 .3rem}
+.exp small{font:.85rem ui-monospace,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.exp p{margin:.5rem 0 0;color:var(--dim);max-width:60ch}
+nav{gap:1.5rem}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<nav><a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 <main>
 <div class="hero">
   <div>
@@ -125,6 +132,19 @@ figure{width:300px;max-width:100%}
     <div><h3>DeepCDR-Hybrid</h3><small>Python, PyTorch, transformers</small></div>
     <div><p>Predicts how cancer cells respond to drugs. Cross-attention fuses drug representations with the cell line’s molecular profile, then a transformer encoder predicts the response. In progress.</p></div>
   </article>
+  <article data-k="web">
+    <div><h3>Safer Auth</h3><small>Node.js, Express, Prisma, PostgreSQL, JWT</small></div>
+    <div><p>A login backend built to resist common attacks. Logging out ends a session immediately, repeated password guesses are rate limited per account, and error messages never reveal whether an email is registered. Each user can only open their own files, and the API answers “not found” and “forbidden” in a way that stops people probing for other accounts.</p>
+    <a href="https://github.com/aastha097/safer_Authentication">GitHub ↗</a></div>
+  </article>
+</section>
+<section id="experience">
+  <h2>Experience</h2>
+  <ol class="exp">
+    <li><span class="n">01</span><div><h3>Shortlisted</h3><small>IITB FOSSEE 2026</small></div></li>
+    <li><span class="n">02</span><div><h3>Fundraiser Intern</h3><small>Muskhurahat Foundation</small><p>Raised funds from 14 donors to support the children in the foundation’s care.</p></div></li>
+    <li><span class="n">03</span><div><h3>Corporate Club Management Leader</h3><small>3rd semester · IIIT Nagpur</small><p>Helped bring in sponsors for our college’s technical event.</p></div></li>
+  </ol>
 </section>
 <section id="about">
   <h2>About me</h2>
